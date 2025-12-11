@@ -1,0 +1,34 @@
+/*
+ * Regras CSS para o Container Principal
+ * (Substitui o SX do Box mais externo)
+ */
+.mainContainer {
+  /* Fundo e altura da tela */
+  background-image: linear-gradient(to bottom, #100c24 0%, #000000 100%);
+  min-height: 100vh; 
+  width: 100%;
+  
+  /* Centralização do conteúdo */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center; 
+}
+
+/*
+ * Regras CSS para o Container de Botões
+ * (Substitui o SX do Box que agrupa os botões)
+ */
+.buttonsGroup {
+  display: flex;
+  gap: 40px; /* Espaçamento entre os botões (aprox. 5 do MUI) */
+  justify-content: center; /* Centraliza os botões */
+
+  /* Media Query para responsividade em telas menores (mobile) */
+  /* Faz com que os botões se empilhem verticalmente */
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+  }
+}
